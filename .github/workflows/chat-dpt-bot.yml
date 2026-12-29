@@ -51,7 +51,7 @@ jobs:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_BASE_URL: ${{ vars.LLM_BASE_URL || 'https://text.pollinations.ai/openai' }}
           LLM_MODEL: ${{ vars.LLM_MODEL || 'openai-fast' }}
-          LLM_MODELS: ${{ vars.LLM_MODELS || 'openai-fast,openai' }}
+          LLM_MODELS: ${{ vars.LLM_MODELS || 'openai-fast,openai,gpt-oss,gpt-oss-20b,ovh-reasoning' }}
         run: python bot.py
 
       - name: Save encrypted state
