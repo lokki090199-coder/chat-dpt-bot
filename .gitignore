@@ -1,0 +1,16 @@
+# Локальные секреты и данные — не коммитить в публичный репозиторий
+.env
+data/
+state_pass.local.txt
+__pycache__/
+*.pyc
+*.log
+*.tmp
+*.pid
+.venv/
+venv/
+web_token.txt
+users.json
+coupons.json
+reminders.json
+feedback.json

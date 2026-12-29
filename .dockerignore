@@ -1,0 +1,13 @@
+.env
+data/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+.venv/
+venv/
+web_token.txt
+users.json
+coupons.json
+reminders.json
+feedback.json
